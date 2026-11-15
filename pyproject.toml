@@ -1,11 +1,11 @@
 [project]
 name = "avogadro-rdkit"
-version = "0.3.0"
+version = "0.3.1"
 description = "RDKit-based plugins for Avogadro 2"
 authors = [{name = "Geoff Hutchison", email = "geoff.hutchison@gmail.com"}]
 license = "BSD-3-Clause"
 requires-python = ">=3.11"
-dependencies = ["rdkit>=2023.3.2"]
+dependencies = ["rdkit>=2026.9.2"]
 
 [project.scripts]
 avogadro-rdkit = "avogadro_rdkit:main"
@@ -13,6 +13,11 @@ avogadro-rdkit = "avogadro_rdkit:main"
 [build-system]
 requires = ["uv_build>=0.10.2,<0.11.0"]
 build-backend = "uv_build"
+
+# .github/workflows/update-dependencies.yml checks PyPI / conda-forge daily for
+# these packages and opens a PR raising their ">=" floors and the version.
+[tool.update-dependencies]
+track = ["rdkit"]
 
 [tool.avogadro]
 minimum-avogadro-version = "2.0"
