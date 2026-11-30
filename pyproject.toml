@@ -1,11 +1,11 @@
 [project]
 name = "avogadro-rdkit"
-version = "0.3.1"
+version = "0.3.2"
 description = "RDKit-based plugins for Avogadro 2"
 authors = [{name = "Geoff Hutchison", email = "geoff.hutchison@gmail.com"}]
 license = "BSD-3-Clause"
 requires-python = ">=3.11"
-dependencies = ["rdkit>=2026.9.2"]
+dependencies = ["rdkit>=2026.9.3"]
 
 [project.scripts]
 avogadro-rdkit = "avogadro_rdkit:main"
